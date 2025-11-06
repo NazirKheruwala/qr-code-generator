@@ -1,0 +1,8 @@
+# Python virtual environment
+venv
+
+# Generated output files
+*.png
+
+# Python cache
+__pycache__/
